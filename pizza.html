@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Pizza Palace</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #fff3e6;
+        }
+
+        header {
+            background-color: #e63946;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            margin: 0 15px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        section {
+            padding: 20px;
+        }
+
+        .menu-item {
+            background-color: white;
+            padding: 15px;
+            margin: 15px 0;
+            border-radius: 8px;
+        }
+
+        img {
+            width: 100%;
+            max-width: 300px;
+            border-radius: 10px;
+        }
+
+        form input, form textarea {
+            width: 100%;
+            padding: 8px;
+            margin: 8px 0;
+        }
+
+        button {
+            background-color: #e63946;
+            color: white;
+            padding: 10px;
+            border: none;
+            cursor: pointer;
+        }
+
+        footer {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 10px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>🍕 Pizza Palace</h1>
+    <p>Fresh • Hot • Delicious</p>
+    <nav>
+        <a href="#about">About</a>
+        <a href="#menu">Menu</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<section id="about">
+    <h2>About Us</h2>
+    <p>
+        Welcome to Pizza Palace! We serve fresh and tasty pizzas made with love.
+        This website is created using basic HTML concepts for practice.
+    </p>
+</section>
+
+<section id="menu">
+    <h2>Our Menu</h2>
+
+    <div class="menu-item">
+        <h3>Margherita Pizza</h3>
+        <img src="https://images.unsplash.com/photo-1604382355076-af4b0eb60143" alt="Margherita Pizza">
+        <ul>
+            <li>Cheese</li>
+            <li>Tomato Sauce</li>
+            <li>Fresh Basil</li>
+        </ul>
+    </div>
+
+    <div class="menu-item">
+        <h3>Pepperoni Pizza</h3>
+        <img src="https://images.unsplash.com/photo-1628840042765-356cda07504e" alt="Pepperoni Pizza">
+        <ul>
+            <li>Cheese</li>
+            <li>Pepperoni</li>
+            <li>Extra Sauce</li>
+        </ul>
+    </div>
+</section>
+
+<section id="contact">
+    <h2>Contact Us</h2>
+
+    <form>
+        <label>Name:</label>
+        <input type="text" placeholder="Enter your name">
+
+        <label>Email:</label>
+        <input type="email" placeholder="Enter your email">
+
+        <label>Message:</label>
+        <textarea rows="4" placeholder="Your message"></textarea>
+
+        <button type="submit">Send Message</button>
+    </form>
+</section>
+
+<footer>
+    <p>© 2026 Pizza Palace | HTML Practice Project</p>
+</footer>
+
+</body>
+</html>
